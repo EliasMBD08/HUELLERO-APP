@@ -1,0 +1,75 @@
+# ## Entornos virtuales ##
+# Ignora los directorios de entornos virtuales comunes como venv, env, etc.
+# Es una mala práctica subir las dependencias de tu proyecto.
+/venv/
+/env/
+/.venv/
+/.env/
+/virtual/
+/venv*
+
+# ## Archivos de caché y compilados de Python ##
+# Estos archivos son generados automáticamente por Python y no son necesarios en el repo.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ## Archivos de distribución y compilación ##
+# Directorios y archivos generados al crear paquetes o ejecutables.
+/output*
+/files*
+/dist/
+/build/
+/*.egg-info/
+/*.spec
+
+# ## Archivos generados por instaladores de paquetes ##
+# Archivos relacionados con la instalación de paquetes.
+pip-wheel-metadata/
+.pip-cache/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ## Archivos de configuración de IDEs y editores ##
+# Configuraciones específicas de tu entorno de desarrollo.
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+
+# ## Archivos de sistema operativo ##
+# Archivos específicos del sistema operativo que no deben estar en el repo.
+.DS_Store
+Thumbs.db
+
+# ## Archivos de pruebas y cobertura ##
+# Reportes y caché generados por herramientas de testing.
+.pytest_cache/
+/htmlcov/
+.coverage
+.coverage.*
+
+# ## Archivos de logs ##
+# Es mejor ignorar los archivos de log para no llenar el repositorio.
+*.log
+
+# ## Bases de datos locales ##
+# Si usas una base de datos para desarrollo local, no la subas.
+*.sqlite3
+*.db
+
+# ## Archivos de dependencias ##
+# El archivo requirements.txt o pyproject.toml es suficiente para gestionar las dependencias.
+/lib/
+/include/
+/bin/
+
+# ## Archivos de ejecutables y binarios ##
+# El ejecutable se genera a partir del código, por lo que no es necesario versionarlo.
+*.exe
+*.out
+*.app
+*.dmg
+
+**/*test.py
